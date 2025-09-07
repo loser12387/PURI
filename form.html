@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit News Item - EduMax Admin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="custom.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation (placeholder, no functionality required) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">EduMax Admin</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Manage Users</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Manage Courses</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Reports</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page container -->
+  <main class="container my-5">
+    <h1 class="mb-4">Edit News Item</h1>
+    
+    <form action="https://students.open.ac.uk/mct/tm252/reflect/reflect.php" method="POST" class="needs-validation" novalidate>
+      <!-- Hidden field -->
+      <input type="hidden" name="itemID" value="10002000-3000-123456abcdef">
+
+      <!-- Title -->
+      <div class="mb-3">
+        <label for="newsTitle" class="form-label">News Title</label>
+        <input type="text" class="form-control" id="newsTitle" name="newsTitle" value="Summer Term Updates">
+      </div>
+
+      <!-- Date -->
+      <div class="mb-3">
+        <label for="newsDate" class="form-label">Date</label>
+        <input type="date" class="form-control" id="newsDate" name="newsDate" value="2025-09-01">
+      </div>
+
+      <!-- Content -->
+      <div class="mb-3">
+        <label for="newsContent" class="form-label">Content</label>
+        <textarea class="form-control" id="newsContent" name="newsContent" rows="5">We are pleased to announce new courses starting this September.</textarea>
+      </div>
+
+      <!-- Author -->
+      <div class="mb-3">
+        <label for="newsAuthor" class="form-label">Author</label>
+        <input type="text" class="form-control" id="newsAuthor" name="newsAuthor" value="Admin Team">
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="btn btn-primary">Save Changes</button>
+      <button type="reset" class="btn btn-secondary">Reset</button>
+    </form>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+

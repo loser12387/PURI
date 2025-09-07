@@ -1,0 +1,8 @@
+h1 {
+  color: #003366; /* EduMax brand colour */
+}
+
+textarea {
+  resize: vertical; /* allow only vertical resizing */
+}
+
